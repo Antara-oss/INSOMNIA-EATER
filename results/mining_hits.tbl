@@ -1,0 +1,14 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+tr|A8MKI5|A8MKI5_ALKOO -          Peptidase_S8         PF00082.28   3.1e-58  194.7   3.2   4.1e-58  194.3   3.2   1.1   1   0   0   1   1   1   1 Peptidase S8 and S53 subtilisin kexin sedolisin OS=Alkaliphilus oremlandii (strain OhILAs) OX=350688 GN=Clos_2786 PE=3 SV=1
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      configs/protease.hmm
+# Target file:     data/thermophilus_proteins.fasta
+# Option settings: hmmsearch --tblout results/mining_hits.tbl -E 1e-10 --cpu 4 configs/protease.hmm data/thermophilus_proteins.fasta 
+# Current dir:     /home/antara/INSOMNIA-EATER
+# Date:            Wed Jan 28 00:06:23 2026
+# [ok]

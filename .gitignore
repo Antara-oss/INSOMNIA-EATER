@@ -1,0 +1,12 @@
+# Ignore huge raw data and results
+*.zip
+*.gz
+*.tar
+
+# Ignore system files
+.DS_Store
+__pycache__/
+
+# Ignore AlphaFold temp files (keep only final PDBs)
+*.pkl
+*.json
